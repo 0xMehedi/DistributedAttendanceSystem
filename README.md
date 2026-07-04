@@ -222,31 +222,7 @@ Run `AttendanceClient.java` multiple times to simulate multiple faculty members 
 
 ---
 
-# 📷 Screenshots
 
-## Server
-
-> Add screenshot here
-
----
-
-## Client GUI
-
-> Add screenshot here
-
----
-
-## Attendance Record
-
-> Add screenshot here
-
----
-
-## Multiple Clients
-
-> Add screenshot here
-
----
 
 # 🎯 Learning Outcomes
 
